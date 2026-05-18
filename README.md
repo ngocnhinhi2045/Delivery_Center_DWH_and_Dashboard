@@ -8,11 +8,6 @@
 Dự án ứng dụng kiến thức Kho dữ liệu (Data Warehouse) và Khai phá dữ liệu để giải quyết bài toán thực tế trong lĩnh vực Logistics. Mục tiêu của dự án là xây dựng một hệ thống dữ liệu tập trung, hỗ trợ phân tích và theo dõi hiệu suất vận hành, tình trạng đơn hàng và doanh thu của một trung tâm giao hàng.
 
 **Thành viên thực hiện - Nhóm 6:**
-* Đặng Ngọc Nhi
-* Hà Thị Kiều Oanh
-* Phạm Minh Phương
-* Nguyễn Thị Anh Thảo
-* *Lớp:* MIS3009_49K29.2 - Trường Đại học Kinh tế, Đại học Đà Nẵng (DUE)
 
 ## 🛠️ Kiến trúc hệ thống (Data Architecture)
 Hệ thống được thiết kế theo luồng xử lý dữ liệu chuẩn (ETL Pipeline):
