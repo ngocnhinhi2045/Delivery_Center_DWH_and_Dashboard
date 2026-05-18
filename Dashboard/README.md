@@ -4,7 +4,7 @@ Một dashboard tương tác được thiết kế để phân tích hiệu su�
 
 ## 📈 Dashboard Preview
 
-![Dashboard Preview](assets/Dashboard.png)
+![Dashboard Preview](https://github.com/ngocnhinhi2045/Delivery_Center_DWH_and_Dashboard/blob/main/assets/Dashboard.png)
 
 ## 📊 Key Features
 
