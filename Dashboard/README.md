@@ -4,7 +4,7 @@ Một dashboard tương tác được thiết kế để phân tích hiệu su�
 
 ## 📈 Dashboard Preview
 
-![Dashboard Preview](assets/dashboard_preview.png)
+![Dashboard Preview](assets/Dashboard.png)
 
 ## 📊 Key Features
 
