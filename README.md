@@ -36,7 +36,7 @@ Nguồn dữ liệu sử dụng trong dự án phản ánh tổng quan hoạt đ
 ## ⚙️ Quy trình ETL chi tiết
 
 ### 1. Bảng Dim_Hubs
-![Dim_Hub_ETL](assets/Dim_Hub_ETL.png)
+![Dim_Hub_ETL](assets/Dim_Hubs_ETL.png)
 * **Extract:** Trích xuất dữ liệu từ file `hub.csv`
 * **Transform:**
   * Chuyển đổi kiểu dữ liệu phù hợp.
