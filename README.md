@@ -7,8 +7,6 @@
 ## 📌 Giới thiệu dự án
 Dự án ứng dụng kiến thức Kho dữ liệu (Data Warehouse) và Khai phá dữ liệu để giải quyết bài toán thực tế trong lĩnh vực Logistics. Mục tiêu của dự án là xây dựng một hệ thống dữ liệu tập trung, hỗ trợ phân tích và theo dõi hiệu suất vận hành, tình trạng đơn hàng và doanh thu của một trung tâm giao hàng.
 
-**Thành viên thực hiện - Nhóm 6:**
-
 ## 🛠️ Kiến trúc hệ thống (Data Architecture)
 Hệ thống được thiết kế theo luồng xử lý dữ liệu chuẩn (ETL Pipeline):
 1. **Extract & Transform (Pentaho Data Integration):** Trích xuất dữ liệu từ các hệ thống nguồn (bán hàng, nhân sự, vận chuyển), thực hiện làm sạch, chuyển đổi và chuẩn hóa cấu trúc dữ liệu.
